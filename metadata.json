@@ -1,0 +1,6 @@
+{
+  "name": "The Tiebreaker",
+  "description": "Make clearer decisions using AI-generated pros and cons lists, weighted comparison tables, and SWOT analyses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
